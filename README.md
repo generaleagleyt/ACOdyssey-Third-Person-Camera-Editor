@@ -1,13 +1,8 @@
 # Third Person Camera Editor
 
-Camera presets for Assassin's Creed Odyssey (Steam 1.5.6), switched in the game without a restart: a hotkey (F4)
-cycles them, and the ACO Mod Menu shows a table where each preset's distance, side and height can be changed live.
-Works on its own, with Ascension, or with First Person Camera Dynamic installed (the "vanilla" word in a preset
-starts from the original game's camera even when one of those is installed). Also: its own field of view setting
-(145 % by default, up to 200 %; the game's slider stops at 115 %), and presets shared as small files.
+Third Person Camera Editor allows you to edit the camera view in-game via the Mod Menu mod. Create your own presets, cycle between them with a key press, share it with others. Still work-in-progress.
 
-An `.asi` plugin for the Ultimate ASI Loader. Settings in `plugins\ThirdPersonCameraEditor.ini`, changed live by the
-ACO Mod Menu if it is installed. Players download the release zip from Nexus Mods; this repository is the source.
+Download from Nexus: [Third Person Camera Editor](https://www.nexusmods.com/assassinscreedodyssey/mods/521)
 
 ## How it works
 
